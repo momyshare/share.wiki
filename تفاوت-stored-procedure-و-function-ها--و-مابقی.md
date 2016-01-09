@@ -25,3 +25,4 @@ cast , convert که convert builtin می باشد که دارای سرعت به�
 دونوع ایندکس گذاری Cluster index و None Cluster !
 none cluster میتواند مقادیر تکراری بگیره!
 cluster نمیتواند مقادیر تکراری بگیرد و کلید اصلی از این نوع می باشد!
+روی یک جدول حداکثر یک cluster میتوان تعریف کرد و 999 تا none cluster!
