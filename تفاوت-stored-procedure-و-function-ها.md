@@ -1,4 +1,4 @@
-stored procedure ها
+stored procedure ها یک بار فقط کامپایل می شود ولی در توابع در هر بار استفاده کامپایل می شود!
 توابع لاگ ها رو ثبت نمی کنند ولی stored procedure لاگ ذخیره می کنه!
 try , catch در توابع وجود نداره ولی در stored procedure موجوده!
 /**********************************************/
@@ -8,5 +8,9 @@ query Optimizer
 1. index1
 2. cach
 query execution
-1. Execution Plan
+1. Execution Plan کاربرد آن برای کاهش هزینه ها می باشد!ودر stored procedure کاربرد دارد!
+کلید های اصلی از نوع cluster می باشند!
 
+تابع قابل استفاده دردستورات dml می باشد.
+در where , having نمی توان SP زد!
+توابع در  join  ها میتوانند استفاده شوند!
