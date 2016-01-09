@@ -21,3 +21,7 @@ query execution
 OuterApply زمانی استفاده میشود که هیچ کلید ارتباطی نداریم و میخواهیم فقط جدول هایی را به هم بچسبانیم!
 http://stackoverflow.com/questions/9275132/real-life-example-when-to-use-outer-cross-apply-in-sql
 cast , convert که convert builtin می باشد که دارای سرعت بهتری است!
+برای ایندکس گذاری میتوان حداکثر 999 تا بر روی هر فیلد ایجاد کرد و بر روی جداول و ویو ها وبر روی nvarchar max و image و تکست نمیتوان ایندکس گذاری کرد!
+دونوع ایندکس گذاری Cluster index و None Cluster !
+none cluster میتواند مقادیر تکراری بگیره!
+cluster نمیتواند مقادیر تکراری بگیرد و کلید اصلی از این نوع می باشد!
