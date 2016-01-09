@@ -14,3 +14,5 @@ query execution
 تابع قابل استفاده دردستورات dml می باشد.
 در where , having نمی توان SP زد!
 توابع در  join  ها میتوانند استفاده شوند!
+در قسمت programmability , type  میتوان نوع های جدیدی که داخل خود دارد!
+تفاوت varchar , nvarchar در varchar پردازش بیشتری برای تبدیل به Nvarchar وجود داره ولی nvarchar فضای بیشتری نیاز داره!
