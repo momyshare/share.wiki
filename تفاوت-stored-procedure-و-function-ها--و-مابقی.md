@@ -16,3 +16,5 @@ query execution
 توابع در  join  ها میتوانند استفاده شوند!
 در قسمت programmability , type  میتوان نوع های جدیدی که داخل خود دارد!
 تفاوت varchar , nvarchar در varchar پردازش بیشتری برای تبدیل به Nvarchar وجود داره ولی nvarchar فضای بیشتری نیاز داره!
+بهترین بازدهی sqlserver با رم 4 گیگ هست!
+در Select های تو در تو به ازای هر رکورد N رکورد پیمایش میشود و به جای آن از Outer Apply استفاده می کنیم!
