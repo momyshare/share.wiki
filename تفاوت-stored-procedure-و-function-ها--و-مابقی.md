@@ -19,3 +19,4 @@ query execution
 بهترین بازدهی sqlserver با رم 4 گیگ هست!
 در Select های تو در تو به ازای هر رکورد N رکورد پیمایش میشود و به جای آن از Outer Apply استفاده می کنیم!
 OuterApply زمانی استفاده میشود که هیچ کلید ارتباطی نداریم و میخواهیم فقط جدول هایی را به هم بچسبانیم!
+http://stackoverflow.com/questions/9275132/real-life-example-when-to-use-outer-cross-apply-in-sql
